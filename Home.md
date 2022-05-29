@@ -57,6 +57,7 @@ IPv4에서 IP 주소의 첫 번째 구조 변화를 나타낸다.<br>
 <img width="435" alt="image" src="https://user-images.githubusercontent.com/63245869/170852100-79db0983-a67b-45a0-a91f-b0a71582cd2c.png">
 
 # 스위치
+처리 가능한 패킷의 숫자가 큰 것으로, 네트워크 단위들을 연결하는 통신 장비로서 소규모 통신을 위한 허브보다 전송속도가 개선된 것이다.
 # 라우터
 컴퓨터 네트워크 간에 데이터 패킷을 전송하는 네트워크 장치. 패킷의 위치를 추출하여, 그 위치에 대한 최적의 경로를 지정하며, 이 경로를 따라 데이터 패킷을 다음 장치로 전달한다.
 # 라우팅 테이블
@@ -69,5 +70,6 @@ https://ko.wikipedia.org/wiki/IP_주소 <br>
 https://ko.wikipedia.org/wiki/네트워크_클래스 <br>
 https://ko.wikipedia.org/wiki/부분망 <br>
 https://ko.wikipedia.org/wiki/사이더_(네트워킹) <br>
+https://ko.wikipedia.org/wiki/네트워크_스위치 <br>
 https://ko.wikipedia.org/wiki/라우터 <br>
 https://ko.wikipedia.org/wiki/라우팅_테이블 <br>
